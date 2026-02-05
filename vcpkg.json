@@ -1,0 +1,19 @@
+{
+  "name": "trade-simulator-cpp",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "ixwebsocket",
+     {
+      "name": "qtbase",
+      "default-features": false,
+      "features": ["widgets", "gui" ,"concurrent", "network", "opengl", "sql"]
+    },
+    {
+      "name": "qttools",
+      "default-features": false,
+      "features": ["linguist", "designer"] 
+    }
+  ],
+  "builtin-baseline": "dbe35ceb30c688bf72e952ab23778e009a578f18"
+}
